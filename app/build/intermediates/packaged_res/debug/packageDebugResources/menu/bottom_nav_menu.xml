@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/trendsFragment" android:icon="@drawable/ic_home" android:title="@string/trends" />
+    <item android:id="@+id/blueprintHomeFragment" android:icon="@drawable/ic_map" android:title="@string/blueprint" />
+    <item android:id="@+id/materialTrackerFragment" android:icon="@drawable/ic_list" android:title="@string/tracker" />
+    <item android:id="@+id/marketplaceFragment" android:icon="@drawable/ic_store" android:title="@string/marketplace" />
+</menu>

@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.HastaShilpa" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:textColorPrimary">@color/textColorPrimary</item>
+        <item name="materialButtonStyle">@style/Widget.HastaShilpa.Button</item>
+        <item name="floatingActionButtonStyle">@style/Widget.HastaShilpa.Fab</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+    </style>
+
+    <style name="Theme.HastaShilpa.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/colorPrimary</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <style name="Widget.HastaShilpa.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@color/colorOnPrimary</item>
+    </style>
+
+    <style name="Widget.HastaShilpa.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+    <style name="Widget.HastaShilpa.Fab" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/colorSecondary</item>
+        <item name="tint">@color/textColorPrimary</item>
+    </style>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="available">#2E7D32</color>
+    <color name="colorBackground">#FAFAF7</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimary">#1B6B3A</color>
+    <color name="colorPrimaryVariant">#145230</color>
+    <color name="colorSecondary">#F4A223</color>
+    <color name="cream">#FFFDF4</color>
+    <color name="sold">#8D6E63</color>
+    <color name="textColorPrimary">#212121</color>
+    <string name="app_name">Hasta-Shilpa</string>
+    <string name="blueprint">Blueprint</string>
+    <string name="calculate_with_ai">Calculate with AI</string>
+    <string name="download_blueprint">Download Blueprint</string>
+    <string name="marketplace">Marketplace</string>
+    <string name="subtitle">Design Bridge for Artisans</string>
+    <string name="tracker">Tracker</string>
+    <string name="trends">Trends</string>
+    <style name="Theme.HastaShilpa" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:textColorPrimary">@color/textColorPrimary</item>
+        <item name="materialButtonStyle">@style/Widget.HastaShilpa.Button</item>
+        <item name="floatingActionButtonStyle">@style/Widget.HastaShilpa.Fab</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+    </style>
+    <style name="Theme.HastaShilpa.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/colorPrimary</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+    <style name="Widget.HastaShilpa.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">10dp</item>
+    </style>
+    <style name="Widget.HastaShilpa.Fab" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/colorSecondary</item>
+        <item name="tint">@color/textColorPrimary</item>
+    </style>
+    <style name="Widget.HastaShilpa.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@color/colorOnPrimary</item>
+    </style>
+</resources>

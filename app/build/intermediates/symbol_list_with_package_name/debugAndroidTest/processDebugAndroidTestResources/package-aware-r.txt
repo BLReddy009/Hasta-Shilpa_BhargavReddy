@@ -1,0 +1,3 @@
+com.hastashilpa.artisan.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

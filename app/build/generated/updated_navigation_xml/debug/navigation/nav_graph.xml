@@ -1,0 +1,22 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:id="@+id/nav_graph"
+app:startDestination="@id/trendsFragment" >
+<fragment
+    android:id="@+id/trendsFragment"
+    android:name="com.hastashilpa.artisan.ui.TrendsFragment"
+    android:label="@string/trends" />
+<fragment
+    android:id="@+id/blueprintHomeFragment"
+    android:name="com.hastashilpa.artisan.ui.BlueprintHomeFragment"
+    android:label="@string/blueprint" />
+<fragment
+    android:id="@+id/materialTrackerFragment"
+    android:name="com.hastashilpa.artisan.ui.MaterialTrackerFragment"
+    android:label="@string/tracker" />
+<fragment
+    android:id="@+id/marketplaceFragment"
+    android:name="com.hastashilpa.artisan.ui.MarketplaceFragment"
+    android:label="@string/marketplace" />
+</navigation>

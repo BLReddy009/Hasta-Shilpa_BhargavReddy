@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Hasta-Shilpa</string>
+    <string name="subtitle">Design Bridge for Artisans</string>
+    <string name="trends">Trends</string>
+    <string name="blueprint">Blueprint</string>
+    <string name="tracker">Tracker</string>
+    <string name="marketplace">Marketplace</string>
+    <string name="download_blueprint">Download Blueprint</string>
+    <string name="calculate_with_ai">Calculate with AI</string>
+</resources>

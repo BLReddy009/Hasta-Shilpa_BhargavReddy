@@ -1,0 +1,158 @@
+[
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_activity_splash.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_item_design_card.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/item_design_card.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_delete.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_home.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_edit.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_price.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_price.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_activity_admin_settings.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/activity_admin_settings.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_activity_price_suggester.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/activity_price_suggester.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_item_text_row.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/item_text_row.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_item_material_entry.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/item_material_entry.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_fragment_marketplace.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/fragment_marketplace.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_add.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_item_marketplace.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/item_marketplace.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_card_bg.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_map.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_empty_state.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/empty_state.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_item_admin_product.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/item_admin_product.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_fragment_tracker.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/fragment_tracker.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_store.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_store.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_search.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_fragment_blueprint_home.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/fragment_blueprint_home.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_activity_main.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_dialog_change_pin.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/dialog_change_pin.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_bot.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_bot.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_fragment_trends.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/fragment_trends.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/menu_top_app_menu.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/menu/top_app_menu.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_badge_amber.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/badge_amber.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_activity_ai_assistant.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/activity_ai_assistant.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_activity_blueprint.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/activity_blueprint.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_list.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_list.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_dialog_add_product.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/dialog_add_product.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_ic_settings.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/layout_bottom_sheet_material.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/layout/bottom_sheet_material.xml"
+    },
+    {
+        "merged": "com.hastashilpa.artisan.app-debug-48:/drawable_badge_green.xml.flat",
+        "source": "com.hastashilpa.artisan.app-main-50:/drawable/badge_green.xml"
+    }
+]

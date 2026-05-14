@@ -1,0 +1,9 @@
+com.hastashilpa.artisan.test.app-jetified-annotation-experimental-1.4.0-0 C:\Users\Admin\.gradle\caches\9.0.0\transforms\099c7dcc9df0a057b7031a357f1d97ca\transformed\jetified-annotation-experimental-1.4.0\res
+com.hastashilpa.artisan.test.app-core-testing-2.2.0-1 C:\Users\Admin\.gradle\caches\9.0.0\transforms\4ed2be1d7f0093a2d4dfd9b29ac5b1aa\transformed\core-testing-2.2.0\res
+com.hastashilpa.artisan.test.app-core-runtime-2.2.0-2 C:\Users\Admin\.gradle\caches\9.0.0\transforms\86b18061961c232579836ed57968be24\transformed\core-runtime-2.2.0\res
+com.hastashilpa.artisan.test.app-jetified-core-1.5.0-3 C:\Users\Admin\.gradle\caches\9.0.0\transforms\b9b49f287a78eae82332c5bbca10121d\transformed\jetified-core-1.5.0\res
+com.hastashilpa.artisan.test.app-androidTest-4 G:\Mind matix\Hasta-Shilpa\app\build\generated\res\resValues\androidTest\debug
+com.hastashilpa.artisan.test.app-updated_navigation_xml-5 G:\Mind matix\Hasta-Shilpa\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.hastashilpa.artisan.test.app-mergeDebugAndroidTestResources-6 G:\Mind matix\Hasta-Shilpa\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.hastashilpa.artisan.test.app-mergeDebugAndroidTestResources-7 G:\Mind matix\Hasta-Shilpa\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.hastashilpa.artisan.test.app-debugAndroidTest-8 G:\Mind matix\Hasta-Shilpa\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="Search"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_admin_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="Admin Settings"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_ai_bot"
+        android:icon="@drawable/ic_bot"
+        android:title="AI Assistant"
+        app:showAsAction="always" />
+</menu>

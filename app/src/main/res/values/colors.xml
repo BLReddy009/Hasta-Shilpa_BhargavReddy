@@ -1,0 +1,11 @@
+<resources>
+    <color name="colorPrimary">#1B6B3A</color>
+    <color name="colorPrimaryVariant">#145230</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#F4A223</color>
+    <color name="colorBackground">#FAFAF7</color>
+    <color name="textColorPrimary">#212121</color>
+    <color name="cream">#FFFDF4</color>
+    <color name="available">#2E7D32</color>
+    <color name="sold">#8D6E63</color>
+</resources>

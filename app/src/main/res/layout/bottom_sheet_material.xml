@@ -1,0 +1,28 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Material Batch"
+            android:textColor="@color/textColorPrimary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        <EditText android:id="@+id/inputProductName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Product name" android:inputType="textCapWords" />
+        <EditText android:id="@+id/inputBambooPoles" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Bamboo poles" android:inputType="number" />
+        <EditText android:id="@+id/inputCaneStrips" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Cane strips" android:inputType="number" />
+        <EditText android:id="@+id/inputHours" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Hours worked" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/inputBatchNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Batch note" android:inputType="textCapSentences" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveMaterialEntry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Save Entry" />
+    </LinearLayout>
+</ScrollView>
